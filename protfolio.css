@@ -11,6 +11,7 @@ header{
     background-position:bottom right, 20px 20px;
     background-size: 600px,none;
     background-repeat: no-repeat;
+    margin-bottom: 100px;
     
 }
 /* common class */
@@ -26,13 +27,36 @@ header{
     border-radius: 7px;
     font-weight: 700;
     font-size: 15px;
+    margin-right: 20px;
+}
+.btn2{
+    padding: 20px 30px ;
+    color: #FD6E0A;
+    background-color: none;
+    border: 2px solid #FD6E0A;
+    border-radius: 7px;
+    font-weight: 700;
+    font-size: 15px;
 }
 .btn:hover{
     background-color: white;
     color:#FD6E0A;
-    transition: 0.5s;
-    border: 3px solid #FD6E0A ;
+    border: 2px solid #FD6E0A ;
     cursor: pointer;
+    border-radius: 7px;
+    transition: 0.5s;
+}
+.btn2:hover{
+    background-color: #FD6E0A;
+    color: aliceblue;
+    transition: 0.5s;
+    cursor: pointer;
+}
+#hero-Dev .text *{
+    margin-bottom: 20px;
+}
+.flex-container .div *{
+    margin-bottom: 10px;
 }
 /* common class end */
 #hero-head{
@@ -42,7 +66,7 @@ header{
     /* border: 1px solid red; */
     display: flex;
     justify-content: space-between;
-    margin-bottom: 100px;
+    margin-bottom: 60px;
 }
 #hero-head h1{
     font-size: 40px;
@@ -57,4 +81,81 @@ header{
 }
 #hero-head ul li{
     padding: 10px 20px;
+}
+/* Hero-Dev */
+#hero-Dev{
+    display: flex;
+    justify-content: space-around;
+    /* border: 1px solid red; */
+}
+#hero-Dev .image img{
+    width:550px;
+    height: 650px;
+    vertical-align: middle;
+}
+#hero-Dev .text{
+    padding-left: 170px;
+    /* border: 1px solid black; */
+    padding-top:170px;
+
+}
+#hero-Dev .text h3{
+    color:rgb(75, 74, 74);
+    font-size: larger;
+}
+#hero-Dev .text h1{
+    font-size: 50px;
+}
+#hero-Dev .text p{
+    font-size: 15px;
+    color: rgb(122, 125, 128);
+}
+#about-section .about-container{
+    text-align: center;
+}
+#about-section .doc{
+    display: flex;
+    justify-content: space-around;
+}
+#about-section .container{
+    background-color:rgb(245, 231, 215) ;
+}
+#about-section .about{
+    padding: 80px;
+    margin-bottom: 70px;
+    /* border: 1px solid red; */
+    text-align: center;
+}
+#about-section{
+    border-radius: 20px;
+    background-color: rgb(245, 231, 215);
+}
+#what{
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.flex-container{
+    display: flex;
+    gap:10px;
+    margin-bottom: 100px;
+}
+.flex-container .div{
+    padding: 10px 20px;
+    /* border: 1px solid black; */
+    background-color: aliceblue;
+    border-radius: 20px;
+}
+.flex-container .div p{
+    color: rgb(119, 122, 124);
+}
+.container .h1{
+    text-align: center;
+}
+#resume{
+    margin-bottom: 30px;
+}
+#Education-container .education{
+    display: flex;
+    justify-content: center;
 }
