@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid-Leyout</title>
+    <style>
+        .grid-container{
+            background-color: antiquewhite;
+            margin: 0 auto;
+            width: 70%;
+        }
+        .gird-12 {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:10px;
+
+        }
+        .grid{
+            border: 1px solid red;
+            text-align: center;
+            width: 200px;
+            height: 100px;
+        }
+        .grid-1{
+            grid-column: span 1;
+            grid-row:span 5;
+            border: 1px solid rebeccapurple;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .grid-11{
+            grid-column: span 3;
+            grid-row: span 1;
+            border: 1px solid rebeccapurple;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="gird-12">
+            <div class="grid-1">
+                <h2>Grid-1</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-2</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-3</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-4</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-5</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-6</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-7</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-8</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-9</h2>
+            </div>
+            <div class="grid">
+                <h2>Grid-10</h2>
+            </div>
+            <div class="grid-11">
+                <h2>Grid-11</h2>
+            </div>
+            <div class="grid-11">
+                <h2>Grid-12</h2>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

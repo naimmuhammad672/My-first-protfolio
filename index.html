@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Flex Html</title>
+    <style>
+        .container{
+            background-color: antiquewhite;
+            width: 100%;
+            height: auto;
+            display: flex;
+            gap: 20px;
+        }
+        .column{
+            border: 1px solid red;
+            background-color: aqua;
+            color: black;
+            border-radius: 20px;
+            font-size: large;
+            padding: 20px;
+        }
+        @media screen and (max-width:576px){
+            .container{
+                flex-direction: column;
+                
+            }
+            .column{
+                background-color: aliceblue;
+                font-size: small;
+            }
+            
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="column">
+            <h1> Our first column</h1>
+            <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat ratione sunt quos corrupti. Eaque culpa mollitia dolores optio, qui fuga? Itaque neque hic ex nulla excepturi tenetur cupiditate. Accusamus, repellendus.Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat ratione sunt quos corrupti. Eaque culpa mollitia dolores optio, qui fuga? Itaque neque hic ex nulla excepturi tenetur cupiditate. Accusamus, repellendus</p>
+        </div>
+        <div class="column">
+            <h1> Our second column</h1>
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque sit quisquam autem dicta itaque culpa, est perferendis possimus corrupti quae in repellendus quod assumenda asperiores fugit quibusdam beatae sapiente quis.Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat ratione sunt quos corrupti. Eaque culpa mollitia dolores optio, qui fuga? Itaque neque hic ex nulla excepturi tenetur cupiditate. Accusamus, repellendus</p>
+        </div>
+    </div>
+    <div class="Items-container">
+        <div class="items"> Items 1</div>
+        <div class="items"> Items 2</div>
+        <div class="items"> Items 3</div>
+        <div class="items"> Items 4</div>
+        <div class="items"> Items 5</div>
+        <div class="items"> Items 6</div>
+        <div class="items"> Items 7</div>
+        <div class="items"> Items 8</div>
+
+    </div>
+</body>
+</html>

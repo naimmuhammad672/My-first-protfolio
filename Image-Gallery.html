@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Image-Gallery </title>
+    <style>
+        .image-gallery{
+            display: grid;
+            grid-template-columns: repeat(6,1fr);
+            grid-template-rows: repeat(6,130px);
+            gap:10px;
+        }
+        .image-gallery img{
+            width: 100%;
+            height: 100%;
+        }
+        .width-leyout{
+            grid-column: span 6;
+            grid-row: span 2;
+        }
+        .Fixed-leyout{
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        .small-leyout{
+            grid-column: span 2;
+            grid-row: span 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <div class="image-gallery">
+            <div class="width-leyout">
+                <img src="images/A.jpg" alt="image">
+            </div>
+            <div class="Fixed-leyout">
+                <img src="images/B.jpg" alt="image">
+            </div>
+            <div class="Fixed-leyout">
+                <img src="images/C.jpg" alt="image">
+            </div>
+            <div class="small-leyout">
+                <img src="images/D.jpg" alt="image">
+            </div>
+            <div class="small-leyout">
+                <img src="images/E.jpg" alt="image">
+            </div>
+            <div class="Fixed-leyout">
+                <img src="images/F.jpg" alt="image">
+            </div>
+            <div class="">
+                <img src="images/G.jpg" alt="image">
+            </div>
+            <div class="">
+                <img src="images/G.jpg" alt="image">
+            </div>
+            <div class="Fixed-leyout">
+                <img src="images/I.jpg" alt="image">
+            </div>
+            <div class="">
+                <img src="images/G.jpg" alt="image">
+            </div>
+            <div class="">
+                <img src="images/G.jpg" alt="image">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
